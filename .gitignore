@@ -1,0 +1,4 @@
+.env
+.env6 # Add this line if you have a .env6
+__pycache__
+*.db # THIS IS CRUCIAL TO PREVENT DB FROM BEING PUBLIC
